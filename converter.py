@@ -10,7 +10,7 @@ logging.basicConfig(
 class CurrencyConverter:
     def __init__(self, api_key):
         self.api_key = api_key
-        self.base_url = f"https://v6.exchangerate-api.com/v6/39ee4fcf8d6d54397336cac0/latest/"
+        self.base_url = f"https://v6.exchangerate-api.com/v6/{self.api_key}/latest/"
 
     def convert(self, from_currency, to_currency, amount):
         try:
